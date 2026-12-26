@@ -1,0 +1,31 @@
+# Compiled executables
+*.exe
+*.out
+*.app
+a.out
+
+# Object and compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.dylib
+
+# Debug symbols and core dumps
+*.pdb
+*.ilk
+*.dSYM/
+core
+core.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
